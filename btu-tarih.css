@@ -1,0 +1,160 @@
+@import url('https://fonts.googleapis.com/css2?family=Marcellus&family=Source+Sans+3:wght@400;500;600;700&display=swap');
+@import url('https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css');
+
+/* Portal başlığı */
+body:has(.btu-tarih) .middle-title {
+    font-family: 'Marcellus', Georgia, serif !important;
+    font-size: 30px !important;
+    font-weight: 400 !important;
+    line-height: 1.45 !important;
+    letter-spacing: .2px !important;
+    text-align: center !important;
+    text-transform: none !important;
+    color: #243f78 !important;
+}
+body:has(.btu-tarih) .middle-title i {
+    display: none !important;
+}
+body:has(.btu-tarih) .printCalendar {
+    text-align: center !important;
+}
+.news:has(.btu-tarih) {
+    text-align: left !important;
+}
+.news:has(.btu-tarih) > .dinamic-content {
+    margin-top: 0 !important;
+    padding-top: 0 !important;
+}
+
+/* Genel içerik */
+.btu-tarih {
+    box-sizing: border-box;
+    width: 100%;
+    max-width: 960px;
+    margin: 0 auto 40px !important;
+    padding: 0 16px !important;
+    font: 400 17px/1.8 'Source Sans 3', Arial, sans-serif;
+    color: #343434;
+}
+.btu-tarih p {
+    font: 400 17px/1.8 'Source Sans 3', Arial, sans-serif;
+    margin: 0 0 22px;
+    text-align: justify;
+    hyphens: auto;
+    color: #343434;
+}
+.btu-tarih h2,
+.btu-tarih h3 {
+    font-family: 'Marcellus', Georgia, serif;
+    font-weight: 400;
+    line-height: 1.45;
+    color: #243f78;
+    text-align: left;
+}
+.btu-tarih h2 {
+    font-size: 22px;
+    margin: 30px 0 16px;
+    padding-bottom: 10px;
+    border-bottom: 1px solid #e5e7eb;
+}
+.btu-tarih h3 {
+    font-size: 19px;
+    margin: 24px 0 12px;
+}
+.btu-tarih h2:first-child {
+    margin-top: 0;
+}
+.btu-tarih strong {
+    font-weight: 600;
+}
+.btu-tarih a {
+    color: #243f78;
+    text-decoration: underline;
+    text-underline-offset: 3px;
+    overflow-wrap: anywhere;
+}
+.btu-tarih ul {
+    padding-left: 24px;
+    margin: 12px 0 24px;
+}
+.btu-tarih li {
+    margin: 7px 0;
+}
+
+/* Sade danışman tablosu */
+.btu-tarih .btu-tarih-table-scroll {
+    overflow-x: auto;
+    margin: 20px 0 26px;
+}
+.btu-tarih table {
+    width: 100%;
+    border-collapse: collapse;
+    font: 400 16px/1.6 'Source Sans 3', Arial, sans-serif;
+}
+.btu-tarih th,
+.btu-tarih td {
+    padding: 13px 16px;
+    text-align: left;
+    vertical-align: middle;
+    border-bottom: 1px solid #dfe5ed;
+}
+.btu-tarih thead th {
+    background: #f5f7fa;
+    color: #243f78;
+    font-weight: 600;
+    border-bottom: 1px solid #dfe5ed;
+}
+.btu-tarih tbody tr:nth-child(even) {
+    background: #fafbfc;
+}
+.btu-tarih .btu-tarih-source-note {
+    font-size: 14px;
+    color: #657184;
+    line-height: 1.7;
+    text-align: left;
+}
+.btu-tarih .btu-tarih-source-note a {
+    font-size: 14px;
+}
+
+/* Mobil */
+@media(max-width: 767px) {
+    body:has(.btu-tarih) .middle-title {
+        font-size: 23px !important;
+        line-height: 1.5 !important;
+        letter-spacing: 0 !important;
+    }
+    .btu-tarih {
+        padding: 0 12px !important;
+    }
+    .btu-tarih p {
+        font-size: 16px;
+        line-height: 1.75;
+    }
+    .btu-tarih h2 {
+        font-size: 20px;
+    }
+    .btu-tarih h3 {
+        font-size: 18px;
+    }
+    .btu-tarih th,
+    .btu-tarih td {
+        padding: 11px 12px;
+        font-size: 15px;
+    }
+}
+
+/* Kurumsal logo ve üst alan */
+.logo {
+    background: url('https://batman.edu.tr/images/files/tarihlogo.png') left center / contain no-repeat !important;
+    width: 280px !important;
+    max-width: 100%;
+    height: 76px !important;
+    flex-shrink: 0;
+}
+.logo a {
+    display: none !important;
+}
+.header-top_area2 {
+    display: none !important;
+}
